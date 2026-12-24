@@ -1,10 +1,10 @@
-# Solución de referencia — Práctica 2 (convocatoria ordinaria): Trabajo Coordinado entre Humanos
+# Solución de referencia - Práctica 2 (convocatoria ordinaria): Trabajo Coordinado entre Humanos
 
 | | |
 |---|---|
 | **Autores** | Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure |
 | **Fecha** | 24 de diciembre de 2026 |
-| **Asignatura** | Algoritmos de Búsqueda II — Grado en Inteligencia Artificial |
+| **Asignatura** | Algoritmos de Búsqueda II - Grado en Inteligencia Artificial |
 | **Institución** | Universidad Rey Juan Carlos |
 | **Depósito** | BURJC Digital (https://hdl.handle.net/10115/544177) y Software Heritage |
 | **Licencia** | MIT (ver [LICENSE](LICENSE)) |
@@ -14,7 +14,7 @@
 ## Qué práctica resuelve
 
 Este repositorio contiene la **solución de referencia** de la **Práctica 2 de la convocatoria ordinaria** de la asignatura
-*Algoritmos de Búsqueda II* (curso 2026-27): **«Trabajo Coordinado entre Humanos»**. El enunciado pide metaheurísticas de los **bloques III y IV** (algoritmos de enjambre y algoritmos evolutivos); aquí se resuelve con un **algoritmo genético híbrido** (evolutivo, algoritmo 1) y **optimización por enjambre de partículas** (PSO, enjambre, algoritmo 2).
+*Algoritmos de Búsqueda II* (curso 2026-27): **"Trabajo Coordinado entre Humanos"**. El enunciado pide metaheurísticas de los **bloques III y IV** (algoritmos de enjambre y algoritmos evolutivos); aquí se resuelve con un **algoritmo genético híbrido** (evolutivo, algoritmo 1) y **optimización por enjambre de partículas** (PSO, enjambre, algoritmo 2).
 
 El proyecto parte de la plantilla que se entregó al estudiantado
 (`Algoritmos-de-busqueda-II/2026-ABIIPractica2Template`, Java 21 + Maven) y respeta todas sus reglas: las
@@ -55,7 +55,7 @@ permutación de los tótems (formato exigido en el fichero CSV de la entrega).
 
 ## Algoritmos
 
-### Algoritmo 1 — Algoritmo genético híbrido (`Algorithms/Algorithm1.java`, `Algorithms/Metaheuristics/HybridGeneticAlgorithm.java`)
+### Algoritmo 1 - Algoritmo genético híbrido (`Algorithms/Algorithm1.java`, `Algorithms/Metaheuristics/HybridGeneticAlgorithm.java`)
 
 Algoritmo genético de estado estacionario (inspirado en Ruiz, Maroto y Alcaraz, 2006):
 
@@ -69,7 +69,7 @@ Algoritmo genético de estado estacionario (inspirado en Ruiz, Maroto y Alcaraz,
 - **Hibridación**: con probabilidad 0,1 el hijo se mejora con la búsqueda local de inserción.
 - **Reemplazo**: el hijo sustituye al peor si es mejor y no hay ya una secuencia idéntica.
 
-### Algoritmo 2 — PSO con claves aleatorias (`Algorithms/Algorithm2.java`, `Algorithms/Metaheuristics/ParticleSwarmOptimization.java`)
+### Algoritmo 2 - PSO con claves aleatorias (`Algorithms/Algorithm2.java`, `Algorithms/Metaheuristics/ParticleSwarmOptimization.java`)
 
 Según la propuesta de Tasgetiren et al. (2007):
 
